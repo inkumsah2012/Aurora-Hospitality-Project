@@ -214,5 +214,40 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Virtual environment
+testingopenai/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Runtime databases
+conversation_memory.db
+aurora_cache.db
+*.db-journal
+
 # Streamlit
 .streamlit/secrets.toml
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+
+# Runtime databases
+conversation_memory.db
+aurora_cache.db
+*.db-journal
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
